@@ -32,4 +32,4 @@ Il sito è statico, basta servire la cartella:
 python -m http.server 8000
 ```
 
-e aprire <http://localhost:8000/>.
+e aprire `localhost:8000` nel browser.
