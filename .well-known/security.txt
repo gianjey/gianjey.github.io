@@ -1,0 +1,4 @@
+Contact: mailto:info@gianjey.it
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: it, en
+Canonical: https://www.gianjey.it/.well-known/security.txt

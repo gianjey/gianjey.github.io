@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Pagina non trovata — Gianluca Moroni</title>
+      <meta name="robots" content="noindex">
+      <meta name="theme-color" content="#0b0f0e">
+      <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico">
+
+      <style>
+         @font-face {
+            font-family: 'JetBrains Mono';
+            font-style: normal;
+            font-weight: 400 800;
+            font-display: swap;
+            src: url('/assets/fonts/jetbrains-mono-latin.woff2') format('woff2');
+         }
+
+         *, *::before, *::after { box-sizing: border-box; }
+
+         body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            background: #0b0f0e;
+            color: #c9d6cf;
+            font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace;
+            font-size: 15px;
+            line-height: 1.7;
+            color-scheme: dark;
+         }
+
+         main { width: 100%; max-width: 560px; }
+         .comando { margin: 0 0 12px; font-size: 14px; color: #8fa197; }
+         .prompt { color: #5ee08a; font-weight: 500; }
+         .codice { font-size: clamp(64px, 22vw, 112px); font-weight: 800; margin: 0; line-height: 1; color: #f2f7f4; letter-spacing: -.02em; }
+         h1 { font-size: 1.25rem; font-weight: 700; margin: 16px 0 0; color: #5ee08a; }
+         .testo { margin: 12px 0 32px; }
+
+         .pulsante {
+            display: inline-flex;
+            align-items: center;
+            min-height: 46px;
+            padding: 0 22px;
+            background: #5ee08a;
+            color: #0b0f0e;
+            font-weight: 700;
+            text-decoration: none;
+         }
+         .pulsante:hover, .pulsante:focus-visible { background: #f2f7f4; }
+
+         :focus-visible { outline: 2px solid #5ee08a; outline-offset: 3px; }
+      </style>
+   </head>
+
+   <body>
+      <main>
+         <p class="comando" aria-hidden="true"><span class="prompt">gianjey@saronno:~$</span> cat pagina</p>
+         <p class="codice">404</p>
+         <h1>Pagina non trovata</h1>
+         <p class="testo">cat: pagina: la pagina che cercavi non esiste o è stata spostata.</p>
+         <a class="pulsante" href="/" aria-label="Torna alla home">cd ~</a>
+      </main>
+   </body>
+</html>
